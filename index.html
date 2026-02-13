@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Love Story Just For You... ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div id="particles-js"></div>
+    <canvas id="heartCanvas"></canvas>
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="music-toggle" title="Play Romance">🎵</button>
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- INITIAL QUESTION SCREEN -->
+    <section id="intro-screen" class="full-page-center">
+        <div class="intro-content">
+            <h1 class="glow-text">My Dearest...</h1>
+            <div class="heart-pulse">❤️</div>
+            <h2 class="main-question">Will you be my Valentine?</h2>
+            <div class="actions">
+                <button id="yes-btn" class="btn btn-yes">YES, FOREVER</button>
+                <button id="no-btn" class="btn btn-no">No</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE LONG BEAUTIFUL JOURNEY (Initially Hidden) -->
+    <main id="love-journey" class="hidden">
+        <!-- Section: The Celebration -->
+        <header class="journey-section celebration-hero">
+            <div class="floating-roses">✨🌹✨🌹✨</div>
+            <h1 class="reveal-text">I Knew You'd Say Yes! 💖</h1>
+            <p class="intro-p">Since the moment I met you, my world changed. Let me show you why you're my everything.
+            </p>
+            <div class="scroll-indicator">
+                <span>Scroll into our world</span>
+                <div class="arrow">↓</div>
+            </div>
+        </header>
+
+        <!-- Section: Our Timeline -->
+        <section class="journey-section timeline">
+            <h2 class="section-title">Our Moments</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>The First Time We Met</h3>
+                        <p>I still remember what you were wearing and how your smile made my heart skip a beat.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Our Best Adventure</h3>
+                        <p>Exploring the world with you is the only way I want to travel.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>The 'Us' Forever</h3>
+                        <p>Every small laugh and deep conversation has led us right here.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: The Love Letter (Interactive Envelope) -->
+        <section class="journey-section love-letter">
+            <h2 class="section-title">A Special Note</h2>
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+                    <div class="flap"></div>
+                    <div class="envelope-body"></div>
+                    <div class="letter">
+                        <div class="parchment-content">
+                            <h2 class="script-font">My Promise</h2>
+                            <p>To my beautiful girl... You are the reason I wake up with a smile. You are the peace in
+                                my chaos and the light in my world.</p>
+                            <p>I promise to cherish you, listen to you, and love you more with every passing heartbeat.
+                                This Valentine's Day is just the beginning of our forever.</p>
+                            <p class="signature">Forever yours, [Your Name]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="click-hint">Click to open my heart</div>
+                <div class="seal" id="seal">❤️</div>
+            </div>
+        </section>
+
+        <!-- Section: Our Future -->
+        <section class="journey-section future">
+            <h2 class="section-title">Our Future Together</h2>
+            <div class="bucket-list">
+                <div class="bucket-item">
+                    <span class="icon">✈️</span>
+                    <p>Travel to our dream city together</p>
+                </div>
+                <div class="bucket-item">
+                    <span class="icon">🏠</span>
+                    <p>Build a cozy home filled with laughter</p>
+                </div>
+                <div class="bucket-item">
+                    <span class="icon">🐶</span>
+                    <p>Adopt a puppy and give it a silly name</p>
+                </div>
+                <div class="bucket-item">
+                    <span class="icon">👵👴</span>
+                    <p>Grow old together and still hold hands</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: 3D Photo Carousel -->
+        <section class="journey-section carousel-section">
+            <h2 class="section-title">Our Beautiful Moments</h2>
+            <div class="carousel-3d">
+                <div class="carousel-container">
+                    <div class="carousel-item active">
+                        <img src="val/WhatsApp Image 2026-02-12 at 21.42.38 (1).jpeg" alt="Our Memory 1">
+                        <div class="carousel-caption">Forever in My Heart</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="val/WhatsApp Image 2026-02-12 at 21.42.38.jpeg" alt="Our Memory 2">
+                        <div class="carousel-caption">You & Me</div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="rotateCarousel(-1)">❮</button>
+                <button class="carousel-btn next" onclick="rotateCarousel(1)">❯</button>
+            </div>
+        </section>
+
+        <!-- Section: Video Montage -->
+        <section class="journey-section video-montage">
+            <h2 class="section-title">Our Love Story in Motion 🎬</h2>
+            <p class="section-subtitle">Every moment with you is a treasure</p>
+            <div class="video-gallery">
+                <div class="video-card" onclick="openVideoModal('val/WhatsApp Video 2026-02-12 at 22.46.40.mp4')">
+                    <div class="video-thumbnail">
+                        <video src="val/WhatsApp Video 2026-02-12 at 22.46.40.mp4" muted></video>
+                        <div class="play-overlay">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <p class="video-title">Our Special Moment 1</p>
+                </div>
+                <div class="video-card" onclick="openVideoModal('val/WhatsApp Video 2026-02-12 at 22.51.58.mp4')">
+                    <div class="video-thumbnail">
+                        <video src="val/WhatsApp Video 2026-02-12 at 22.51.58.mp4" muted></video>
+                        <div class="play-overlay">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <p class="video-title">Our Special Moment 2</p>
+                </div>
+                <div class="video-card" onclick="openVideoModal('val/WhatsApp Video 2026-02-12 at 22.52.21.mp4')">
+                    <div class="video-thumbnail">
+                        <video src="val/WhatsApp Video 2026-02-12 at 22.52.21.mp4" muted></video>
+                        <div class="play-overlay">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <p class="video-title">Our Special Moment 3</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Modal -->
+        <div id="videoModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" onclick="closeVideoModal()">&times;</span>
+                <video id="modalVideo" controls autoplay>
+                    <source src="" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <!-- Section: Interactive Photo Gallery with Lightbox -->
+        <section class="journey-section gallery">
+            <h2 class="section-title">Captured Love</h2>
+            <div class="photo-grid">
+                <div class="polaroid" style="--rotation: -5deg" onclick="openLightbox(0)">
+                    <img src="val/WhatsApp Image 2026-02-12 at 21.42.38 (1).jpeg" alt="Memory">
+                    <p>That Perfect Moment</p>
+                </div>
+                <div class="polaroid" style="--rotation: 3deg" onclick="openLightbox(1)">
+                    <img src="val/WhatsApp Image 2026-02-12 at 21.42.38.jpeg" alt="Memory">
+                    <p>Our Happy Place</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-img" src="" alt="Full size">
+            <button class="lightbox-prev" onclick="changeLightboxImage(-1)">❮</button>
+            <button class="lightbox-next" onclick="changeLightboxImage(1)">❯</button>
+        </div>
+
+        <!-- Section: Interactive Love Quiz -->
+        <section class="journey-section quiz-section">
+            <h2 class="section-title">How Well Do You Know Us? 💕</h2>
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-question active" data-question="0">
+                    <h3>What's our favorite thing to do together?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" onclick="answerQuiz(0, 0)">Watch movies</button>
+                        <button class="quiz-option correct" onclick="answerQuiz(0, 1)">Everything! 💖</button>
+                        <button class="quiz-option" onclick="answerQuiz(0, 2)">Go out</button>
+                    </div>
+                </div>
+                <div class="quiz-question" data-question="1">
+                    <h3>What makes our love special?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" onclick="answerQuiz(1, 0)">We're cute</button>
+                        <button class="quiz-option correct" onclick="answerQuiz(1, 1)">Everything about us! ✨</button>
+                        <button class="quiz-option" onclick="answerQuiz(1, 2)">We're fun</button>
+                    </div>
+                </div>
+                <div class="quiz-question" data-question="2">
+                    <h3>How much do I love you?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" onclick="answerQuiz(2, 0)">A lot</button>
+                        <button class="quiz-option" onclick="answerQuiz(2, 1)">So much</button>
+                        <button class="quiz-option correct" onclick="answerQuiz(2, 2)">More than words can say!
+                            ❤️</button>
+                    </div>
+                </div>
+                <div class="quiz-result hidden">
+                    <h3>You got <span id="quizScore">0</span>/3 correct!</h3>
+                    <p class="quiz-message">But the real answer is: I love you infinitely! 💖</p>
+                    <button class="btn btn-yes" onclick="restartQuiz()">Play Again</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Floating Photo Memories -->
+        <section class="journey-section floating-memories">
+            <h2 class="section-title">Memories Floating in Love</h2>
+            <div class="floating-photos-container">
+                <div class="floating-photo" style="--float-delay: 0s; --float-duration: 8s;">
+                    <img src="val/WhatsApp Image 2026-02-12 at 21.42.38 (1).jpeg" alt="Memory">
+                </div>
+                <div class="floating-photo" style="--float-delay: 2s; --float-duration: 10s;">
+                    <img src="val/WhatsApp Image 2026-02-12 at 21.42.38.jpeg" alt="Memory">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Love Message Generator -->
+        <section class="journey-section message-generator">
+            <h2 class="section-title">Generate a Love Message 💌</h2>
+            <button class="btn btn-yes" onclick="generateLoveMessage()">Click for a Sweet Message</button>
+            <div class="generated-message" id="generatedMessage"></div>
+        </section>
+
+        <!-- Section: Reasons -->
+        <section class="journey-section reasons">
+            <h2 class="section-title">1,000 Reasons To Love You</h2>
+            <div class="reasons-stack">
+                <div class="reason-bar">Your eyes that sparkle like stars... ✨</div>
+                <div class="reason-bar">The way you understand me without words... 💖</div>
+                <div class="reason-bar">Your infectious kindness... 🌹</div>
+                <div class="reason-bar">How you make me a better man every day... 👑</div>
+            </div>
+        </section>
+
+        <!-- Section: Closing -->
+        <footer class="journey-section finale">
+            <div class="countdown-card">
+                <h3>Our Countless Days Together</h3>
+                <div id="countdown">00d 00h 00m 00s</div>
+                <p>Until our next favorite date.</p>
+            </div>
+            <h2 class="final-message">I Love You, Babe. ❤️</h2>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
